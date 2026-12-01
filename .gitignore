@@ -1,0 +1,11 @@
+/svod
+/dist/
+.local/
+svod.local.yaml
+/svod.exe
+/.env
+/.env.*
+.DS_Store
+/svod.yaml
+/svod.state.json
+/example/svod.state.json

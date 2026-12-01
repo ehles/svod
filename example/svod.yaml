@@ -1,0 +1,6 @@
+url: https://confluence.example.com
+space: DOC
+root_page: 0
+docs_dir: docs
+exclude:
+  - "**/draft/**"

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>svod</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">sv<span>o</span>d</div>
+  <div id="target" class="target">loading…</div>
+  <div class="spacer"></div>
+  <div id="counts" class="counts"></div>
+  <button id="replan" title="Recompute the plan">⟳ replan</button>
+  <button id="push" class="primary">push…</button>
+</header>
+
+<main>
+  <section id="tree-pane">
+    <div id="tree" class="tree">loading…</div>
+    <div id="prunes" class="prunes"></div>
+  </section>
+
+  <section id="details-pane">
+    <div id="details-empty" class="empty">select a page to see its details</div>
+    <div id="details" hidden>
+      <h2 id="d-title"></h2>
+      <div class="meta">
+        <span id="d-rel" class="dim"></span>
+        <a id="d-conf" target="_blank" rel="noopener" hidden>open in Confluence ↗</a>
+      </div>
+      <div class="tabs" id="tabs">
+        <button data-tab="preview" class="active">preview</button>
+        <button data-tab="markdown">markdown</button>
+        <button data-tab="storage">storage</button>
+      </div>
+      <div id="tab-preview" class="tab-body content"></div>
+      <pre id="tab-markdown" class="tab-body" hidden></pre>
+      <pre id="tab-storage" class="tab-body" hidden></pre>
+      <div id="d-attach" class="attach"></div>
+    </div>
+  </section>
+
+  <section id="bottom-pane">
+    <div class="pane-title">warnings</div>
+    <div id="warnings" class="warnings"></div>
+    <div class="pane-title">push log</div>
+    <div id="log" class="log"></div>
+  </section>
+</main>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-box">
+    <h3>Push <span id="m-summary"></span>?</h3>
+    <label><input type="checkbox" id="m-prune"> prune: archive orphaned pages</label>
+    <label><input type="checkbox" id="m-prune-delete"> prune-delete: remove permanently</label>
+    <label><input type="checkbox" id="m-adopt" checked> adopt pages found by title</label>
+    <div class="modal-actions">
+      <button id="m-cancel">cancel</button>
+      <button id="m-go" class="primary">push</button>
+    </div>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

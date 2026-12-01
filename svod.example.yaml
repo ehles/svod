@@ -1,0 +1,9 @@
+# svod configuration (paths are resolved relative to this file's directory)
+url: https://confluence.example.com
+space: DEV
+root_page: 123456789
+docs_dir: docs
+exclude:
+  - "**/draft/**"
+  - "**/.*/**"
+# ca_file: /path/to/ca.pem   # optional, also SVOD_CA env
